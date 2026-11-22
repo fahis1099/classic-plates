@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>ORDER</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css">
+	<link rel="stylesheet" type="text/css" href="css/footer.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.css">
+	<style>
+		h5{
+			color: white;
+			margin-top: 50px;;
+			font-size: 35px;
+			text-align: center;
+		}
+		.contain{
+        	width: 600px;
+        	padding-left: 30%;
+			padding-top: 70px;
+            }
+      	table{
+			color: white;
+        	text-align: center;
+        	border-color: #281313;
+			width: 100%;
+        }
+		td{
+			height: 30px;
+		}
+	  	.footer{
+			background-color: #24262b;
+    		margin-top: 100px;
+		}
+		#btn1{
+			margin-top: 20px;
+			width: 100px;
+			height: 30px;
+			color: white;
+			font-size: 15px;
+			background-color: #58122c;
+			border-radius: 100px;
+			box-shadow: rgba(44, 187, 99, .2) 0 -25px 18px -14px inset,rgba(44, 187, 99, .15) 0 1px 2px,rgba(44, 187, 99, .15) 0 2px 4px,rgba(44, 187, 99, .15) 0 4px 8px,rgba(44, 187, 99, .15) 0 8px 16px,rgba(44, 187, 99, .15) 0 16px 32px;
+			color: white;
+			cursor: pointer;
+			display: inline-block;
+			font-family: CerebriSans-Regular,-apple-system,system-ui,Roboto,sans-serif;
+			padding:5px;
+			text-align: center;
+			text-decoration: none;
+			transition: all 250ms;
+			border: 0;
+			user-select: none;
+			-webkit-user-select: none;
+			touch-action: manipulation;
+			margin-left: 5px;
+		}
+		#btn1:hover{
+			background-color: white;
+			color: black;
+		}
+		#btn2{
+			margin-top: 20px;
+			width: 65px;
+			height: 30px;
+			color: white;
+			font-size: 15px;
+			background-color: #58122c;
+			border-radius: 100px;
+			box-shadow: rgba(44, 187, 99, .2) 0 -25px 18px -14px inset,rgba(44, 187, 99, .15) 0 1px 2px,rgba(44, 187, 99, .15) 0 2px 4px,rgba(44, 187, 99, .15) 0 4px 8px,rgba(44, 187, 99, .15) 0 8px 16px,rgba(44, 187, 99, .15) 0 16px 32px;
+			color: white;
+			cursor: pointer;
+			display: inline-block;
+			font-family: CerebriSans-Regular,-apple-system,system-ui,Roboto,sans-serif;
+			padding:5px;
+			text-align: center;
+			text-decoration: none;
+			transition: all 250ms;
+			border: 0;
+			user-select: none;
+			-webkit-user-select: none;
+			touch-action: manipulation;
+		}
+		#btn2:hover{
+			background-color: white;
+			color: black;
+		}
+		#btn3{
+			margin-top: 20px;
+			margin-left: 10px;;
+			width: 65px;
+			height: 30px;
+			color: white;
+			font-size: 15px;
+			background-color: #58122c;
+			border-radius: 100px;
+			box-shadow: rgba(44, 187, 99, .2) 0 -25px 18px -14px inset,rgba(44, 187, 99, .15) 0 1px 2px,rgba(44, 187, 99, .15) 0 2px 4px,rgba(44, 187, 99, .15) 0 4px 8px,rgba(44, 187, 99, .15) 0 8px 16px,rgba(44, 187, 99, .15) 0 16px 32px;
+			color: white;
+			cursor: pointer;
+			display: inline-block;
+			font-family: CerebriSans-Regular,-apple-system,system-ui,Roboto,sans-serif;
+			padding:5px;
+			text-align: center;
+			text-decoration: none;
+			transition: all 250ms;
+			border: 0;
+			user-select: none;
+			-webkit-user-select: none;
+			touch-action: manipulation;
+		}
+		#btn3:hover{
+			background-color: white;
+			color: black;
+		}
+	</style>
+	<script type="text/javascript">
+		function computecost(){
+        var lolipop=document.getElementById("lolipop").value;
+        var pepper=document.getElementById("pepper").value;
+        var dragon=document.getElementById("dragon").value;
+		var spinach=document.getElementById("spinach").value;
+		var greek=document.getElementById("greek").value;
+		var caesar=document.getElementById("caesar").value;
+		var rose=document.getElementById("rose").value;
+		var honey=document.getElementById("honey").value;
+		var meals=document.getElementById("meals").value;
+		var pbir=document.getElementById("pbir").value;
+		var vbir=document.getElementById("vbir").value;
+		var cbir=document.getElementById("cbir").value;
+		var gulab=document.getElementById("gulab").value;
+		var elaneer=document.getElementById("elaneer").value;
+		var falooda=document.getElementById("falooda").value;
+		var rasmalai=document.getElementById("rasmalai").value;
+        document.getElementById("cost").value=totalcost=lolipop*150+pepper*150+dragon*180+spinach*100+greek*160+caesar*180+rose*160+honey*200+meals*150+pbir*280+vbir*120+cbir*200+gulab*150+elaneer*110+falooda*90+rasmalai*125;
+      }
+	function myFunction() {
+		   alert("Thank You For The Order");
+		 }
+</script>
+	
+</head>
+<body>
+	<header>
+		<div class="main">
+		<div class="logo">
+			<img src="./image/logo.png">
+		</div>
+		
+		<ul>
+			<li><a href="home.html"><i class="fas fa-home"></i> Home</a></li>
+			<li><a href="menu.html"><i class='fas fa-book-open'></i> Menu</a></li>
+			<li class="active"><a href="order.html"><i class='fas fa-pen'></i> Order</a></li>
+			<li><a href="reserve.html"><i class='fas fa-chair'></i> Reserve</li></a>
+			<li><a href="contact.html"><i class="material-icons">&#xe0ba;</i> Contact</a></li>
+		   <li><a href="aboutus.html"><i class="fa-solid fa-address-card"></i> About</a></li>
+		  </ul>
+			</div>
+			<div class="title"> 
+				<h4>ORDER</h4>
+			</div>
+			<div class="title"> 
+				<br><br>
+				<br><br>
+				<br><br>
+				<h3>“Are You Ready”</h3>
+			</div>
+	</header>
+	<h5>MAKE YOUR ORDER</h5>
+	<div class="contain">
+        <form onsubmit="myFunction()">
+        <table border="3" cellspacing="2">
+            <tr style="height: 40px;">
+                <th colspan="2">ITEMS</th>
+                <th>PRICE</th>
+                <th>QUANTITY</th>
+            </tr>
+            <tr>
+                <th rowspan="4" style="width: 25%;">STARTERS</th>
+                <td id="item">Chichken Lolipop</td>
+                <td>150</td>
+                <td><input type="text" id="lolipop" size="5"></td>
+            </tr>
+            <tr>
+                <td id="item">Chichken Pepper</td>
+                <td>150</td>
+                <td><input type="text" id="pepper" size="5"></td>
+            </tr>
+            <tr>
+                <td id="item">Dragon Chicken</td>
+                <td>180</td>
+                <td><input type="text" id="dragon" size="5"></td>
+            </tr>
+            <tr>
+                <td id="item">Spinach Delight</td>
+                <td>100</td>
+                <td><input type="text" id="spinach" size="5"></td>
+            </tr>
+            <tr>
+                <th rowspan="4" style="width: 25%;">lolipop</th>
+                <td id="item">Greek Salad</td>
+                <td>160</td>
+                <td><input type="text" id="greek" size="5"></td>
+            </tr>
+            <tr>
+                <td id="item">Caesar Salad</td>
+                <td>180</td>
+                <td><input type="text" id="caesar" size="5"></td>
+            </tr>
+            <tr>
+                <td id="item">Marie Rose Salad</td>
+                <td>160</td>
+                <td><input type="text" id="rose" size="5"></td>
+            </tr>
+            <tr>
+                <td id="item">Honey Mint Salad</td>
+                <td>200</td>
+                <td><input type="text" id="honey" size="5"></td>
+            </tr>
+            <tr>
+                <th rowspan="4" style="width: 25%;">MAIN COURSE</th>
+                <td id="item">Meals</td>
+                <td>150</td>
+                <td><input type="text" id="meals" size="5"></td>
+            </tr>
+            <tr>
+                <td id="item">Prawns Biriyani</td>
+                <td>280</td>
+                <td><input type="text" id="pbir" size="5"></td>
+            </tr>           
+			 <tr>
+                <td id="item">Vegitable Biriyani</td>
+                <td>120</td>
+                <td><input type="text" id="vbir" size="5"></td>
+            </tr>           
+			<tr>
+                <td id="item">Chicken Biriyani</td>
+                <td>200</td>
+                <td><input type="text" id="cbir" size="5"></td>
+            </tr>
+            <tr> 
+            	<th rowspan="4" style="width: 25%;">DESSERT</th>
+            	<td id="item">Gulab Jamun</td>
+            	<td>150</td>
+            	<td><input type="text" id="gulab" size="5"></td>
+        	</tr>           
+			<tr>
+                <td id="item">Elaneer Payasam</td>
+                <td>110</td>
+                <td><input type="text" id="elaneer" size="5"></td>
+            </tr>            
+			<tr>
+                <td id="item">Falooda</td>
+                <td>90</td>
+                <td><input type="text" id="falooda" size="5"></td>
+            </tr>            
+			<tr>
+                <td id="item">Rasmalai</td>
+                <td>125</td>
+                <td><input type="text" id="rasmalai" size="5"></td>
+            </tr>
+        </table>
+		<p>
+			<input type="text" placeholder="Table Number" id="num"  onblur="this.blur();" required>
+
+			<input type="button" value="Totalcost" id="btn1" onclick="computecost();" />
+			<input type="text" id="cost" size="5" onblur="this.blur();">
+		</p>
+		<P>
+			<input type="submit" value="Order" id="btn2"/>
+			<input type="reset" value="Clear" id="btn3"/>
+		</P>
+        </form>
+        </div>
+	<footer class="footer">
+		<br><br>
+		<div class="container">
+			<div class="row">
+				<div class="footer-col" style="margin-left: 10%">
+					<h4>QUICK LINKS</h4>
+					<ul>
+						<li><a href="home.html">home</a></li>
+						<li><a href="aboutus.html">about</a></li>
+						<li><a href="menu.html">menu</a></li>
+						<li><a href="order.html">order</a></li>
+						<li><a href="reserve.html">reserve</a></li>
+						<li><a href="contact.html">contact</a></li>
+					</ul>
+				</div>
+				<div class="footer-col">
+					<h4>LOCATIONS</h4>
+					<ul>
+						<li><a href="#">Kochi</a></li>
+						<li><a href="#">Calicut</a></li>
+						<li><a href="#">Mumbai</a></li>
+						<li><a href="#">Chennai</a></li>
+						<li><a href="#">Banglore</a></li>
+						<li><a href="#">Goa</a></li>
+					</ul>
+				</div>
+
+				<div class="footer-col">
+					<h4>follow us</h4>
+					<br>
+					<div class="social-links">
+						<a href="#"><i class="fab fa-facebook-f"></i></a>
+						<a href="#"><i class="fab fa-twitter"></i></a>
+						<a href="#"><i class="fab fa-instagram"></i></a>
+						<a href="#"><i class="fab fa-linkedin-in"></i></a>
+					</div>
+				</div>
+			</div>
+		</div>
+		<br>
+		<br>
+   </footer>
+	<p style="color: rgb(81, 81, 81);text-align: center;"><i class='far fa-copyright'></i> Copyright 2024 - Classic Plates. All Rights Reserved. | Powered By Meridian Solutions Inc.</p>
+	<br>
+</body>
+</html>
