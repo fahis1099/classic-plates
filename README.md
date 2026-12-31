@@ -2,6 +2,10 @@
 
 **Classic Plates** is a restaurant website front-end project built with HTML, CSS, and JavaScript. It presents a restaurant-style website where visitors can explore food items, view menu categories, calculate an order total, and fill out a table reservation form.
 
+## Live Demo
+
+**Visit the website:** [https://classic-plates.vercel.app/](https://classic-plates.vercel.app/)
+
 ## Project Overview
 
 The website is organized into separate pages for the restaurant home page, menu, ordering, table reservation, contact information, and about section. It uses food images, styled navigation, and interactive form elements to demonstrate a restaurant website experience.
